@@ -3,8 +3,8 @@
 ## Robot arm: keyframe animation
 
 
+https://github.com/user-attachments/assets/4f2d6825-39c1-4ea7-9b47-277d2fd53ffa
 
-Uploading Screen Recording 2026-11-21 at 12.08.02 PM.mov…
 
 
 
