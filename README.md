@@ -3,7 +3,11 @@
 ## Robot arm: keyframe animation
 
 
-https://github.com/user-attachments/assets/4f2d6825-39c1-4ea7-9b47-277d2fd53ffa
+
+
+https://github.com/user-attachments/assets/956c6b68-fe21-47a1-b479-0376dc8d2129
+
+
 
 
 
