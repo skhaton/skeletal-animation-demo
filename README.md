@@ -1,6 +1,6 @@
 # Skeletal Animation and Inverse Kinematics (C++)
 
-## Robot arm: keyframe animation
+## Robot arm: keyframe animation and inverse kinematics
 
 
 
